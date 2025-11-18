@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Schedule</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fff;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            font-weight: normal;
+            font-style: italic;
+            color: #1a1a1a;
+        }
+
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: 120px repeat(5, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .cell {
+            padding: 15px;
+            text-align: center;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .time-cell {
+            background-color: #b3e5e6;
+            color: #1a1a1a;
+        }
+
+        .day-header {
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+
+        .monday { background-color: #ffc0e0; }
+        .tuesday { background-color: #ffe4b3; }
+        .wednesday { background-color: #ffc0e0; }
+        .thursday { background-color: #ffe4b3; }
+        .friday { background-color: #ffc0e0; }
+
+        .note-section {
+            background-color: #b3e5e6;
+            padding: 20px;
+            border-radius: 25px;
+            margin-top: 20px;
+        }
+
+        .note-section h3 {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Weekly schedule</h1>
+        </div>
+
+        <div class="schedule-grid">
+            <!-- Header Row -->
+            <div class="cell time-cell"></div>
+            <div class="cell day-header monday">Monday</div>
+            <div class="cell day-header tuesday">Tuesday</div>
+            <div class="cell day-header wednesday">Wednesday</div>
+            <div class="cell day-header thursday">Thursday</div>
+            <div class="cell day-header friday">Friday</div>
+
+            <!-- 08:00 -->
+            <div class="cell time-cell">08:00</div>
+            <div class="cell monday">Mathematics</div>
+            <div class="cell tuesday">English</div>
+            <div class="cell wednesday">Science</div>
+            <div class="cell thursday">Mathematics</div>
+            <div class="cell friday">Art</div>
+
+            <!-- 09:00 -->
+            <div class="cell time-cell">09:00</div>
+            <div class="cell monday">English</div>
+            <div class="cell tuesday">Mathematics</div>
+            <div class="cell wednesday">Physical Ed</div>
+            <div class="cell thursday">Science</div>
+            <div class="cell friday">Music</div>
+
+            <!-- 10:00 -->
+            <div class="cell time-cell">10:00</div>
+            <div class="cell monday">Science</div>
+            <div class="cell tuesday">History</div>
+            <div class="cell wednesday">Mathematics</div>
+            <div class="cell thursday">English</div>
+            <div class="cell friday">Social Studies</div>
+
+            <!-- 11:00 -->
+            <div class="cell time-cell">11:00</div>
+            <div class="cell monday">Social Studies</div>
+            <div class="cell tuesday">Science</div>
+            <div class="cell wednesday">English</div>
+            <div class="cell thursday">Geography</div>
+            <div class="cell friday">Mathematics</div>
+
+            <!-- 12:00 -->
+            <div class="cell time-cell">12:00</div>
+            <div class="cell monday">Lunch Break</div>
+            <div class="cell tuesday">Lunch Break</div>
+            <div class="cell wednesday">Lunch Break</div>
+            <div class="cell thursday">Lunch Break</div>
+            <div class="cell friday">Lunch Break</div>
+
+            <!-- 13:00 -->
+            <div class="cell time-cell">13:00</div>
+            <div class="cell monday">Computer</div>
+            <div class="cell tuesday">Art</div>
+            <div class="cell wednesday">Library</div>
+            <div class="cell thursday">Music</div>
+            <div class="cell friday">Computer</div>
+
+            <!-- 14:00 -->
+            <div class="cell time-cell">14:00</div>
+            <div class="cell monday">Physical Ed</div>
+            <div class="cell tuesday">Geography</div>
+            <div class="cell wednesday">History</div>
+            <div class="cell thursday">Physical Ed</div>
+            <div class="cell friday">Science</div>
+
+            <!-- 15:00 -->
+            <div class="cell time-cell">15:00</div>
+            <div class="cell monday">Activity</div>
+            <div class="cell tuesday">Music</div>
+            <div class="cell wednesday">Art</div>
+            <div class="cell thursday">Activity</div>
+            <div class="cell friday">English</div>
+
+            <!-- 16:00 -->
+            <div class="cell time-cell">16:00</div>
+            <div class="cell monday">Study Hall</div>
+            <div class="cell tuesday">Study Hall</div>
+            <div class="cell wednesday">Study Hall</div>
+            <div class="cell thursday">Study Hall</div>
+            <div class="cell friday">Study Hall</div>
+        </div>
+
+        <div class="note-section">
+            <h3>Note: Please bring all necessary materials. Check school calendar for exam dates and special events.</h3>
+        </div>
+    </div>
+</body>
+</html>
